@@ -1,0 +1,6 @@
+# Production model selection for NEU-DET Steel Surface Inspection
+production:
+  NEU-DET:
+    model: yolo11n_neu_det
+    yolo_enabled: true
+    geometry_enabled: false

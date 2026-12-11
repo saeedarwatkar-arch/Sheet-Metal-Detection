@@ -1,0 +1,13 @@
+# Global defaults for Shield Sight NEU-DET Inspection System
+seed: 42
+input_size: [320, 320]
+
+yolo:
+  weights: best.pt
+  imgsz: 320
+  conf: 0.25
+  device: cpu
+
+thresholds:
+  yolo_conf: 0.25
+  yolo_mask_area_frac: 0.0

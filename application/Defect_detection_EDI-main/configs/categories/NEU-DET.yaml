@@ -1,0 +1,12 @@
+category: NEU-DET
+kind: texture
+geometry_enabled: false
+anomaly_model: yolo11n_neu_det
+input_size: [320, 320]
+yolo:
+  imgsz: 320
+  conf: 0.25
+  device: cpu
+thresholds:
+  yolo_conf: 0.25
+  yolo_mask_area_frac: 0.0

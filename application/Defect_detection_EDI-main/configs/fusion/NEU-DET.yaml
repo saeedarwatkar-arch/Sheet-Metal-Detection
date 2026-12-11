@@ -1,0 +1,3 @@
+mode: rules
+yolo_conf_threshold: 0.25
+yolo_mask_area_threshold: 0.0

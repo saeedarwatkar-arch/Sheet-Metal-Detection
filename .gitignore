@@ -1,0 +1,68 @@
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Vite frontend dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+.output/
+.vinxi/
+.tanstack/
+.nitro/
+logs/
+*.log
+npm-debug.log*
+*.local
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Local runtime SQLite database & generated inspection artifacts
+storage/
+*.db
+*.sqlite
+*.sqlite3
+
+# Large NEU-DET dataset images, labels & YOLO caches (keep data.yaml)
+model/NEU-DET-Project/NEU-DET-YOLO/images/
+model/NEU-DET-Project/NEU-DET-YOLO/labels/
+*.cache
+
+# Unnecessary training runs, base weights & intermediate checkpoints
+model/NEU-DET-Project/yolo11n.pt
+model/NEU-DET-Project/runs/demo_predictions/
+model/NEU-DET-Project/runs/detect/
+model/NEU-DET-Project/runs/yolo11n_neu_det_test/
+model/NEU-DET-Project/runs/yolo11n_neu_det/weights/epoch*.pt
+model/NEU-DET-Project/runs/yolo11n_neu_det/weights/last.pt
+
+# Explicitly track trained production weights (5.18 MiB — under GitHub 100 MB limit)
+!model/NEU-DET-Project/runs/yolo11n_neu_det/weights/best.pt
+
+# Unused binary model drop-ins / archives
+*.onnx
+*.onnx.data
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+__MACOSX/
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
